@@ -1,0 +1,5 @@
+# Evidence files are served only through media.php (after a permission check).
+Require all denied
+<IfModule !mod_authz_core.c>
+  Deny from all
+</IfModule>
